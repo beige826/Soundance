@@ -6,9 +6,9 @@ Soundance 是一款 Mac 菜单栏音频工具。调节每个 App 的音量、切
 
 [下载 Mac 版](#下载与安装) · [官网](https://soundance.top) · [使用帮助](https://soundance.top/guide)
 
-## 1.8 更新说明
+## 1.8.1 更新说明
 
-新增 30 款设备图标，支持拖动调整设备列表和自动切换优先级，优化音量面板操作。
+从应用内购买 Pro，付款后自动激活当前 Mac。
 
 ## 功能介绍
 
@@ -46,13 +46,15 @@ Soundance 是一款 Mac 菜单栏音频工具。调节每个 App 的音量、切
 
 **Pro 免费试用 14 天，一次购买，永久使用。** 基础功能永久免费。
 
-[购买 Pro](https://license.soundance.top/purchase) · [激活与找回授权](https://soundance.top/guide#license)
+在「设置 → 许可证」中点「买断解锁 Pro」，填写收件邮箱并用支付宝扫码。付款后，Soundance 会自动激活这台 Mac。请保留授权邮件，方便重装时恢复。单独在网页购买时，请在应用内输入授权码。
+
+[网页购买授权码](https://license.soundance.top/purchase) · [激活与找回授权](https://soundance.top/guide#license)
 
 ## 下载与安装
 
 适用于 Apple 芯片（M 系列）的 Mac，需要 macOS 14.2 或更新版本。
 
-[下载 DMG](https://soundance.top/downloads/Soundance-1.8.dmg) · [下载 ZIP](https://soundance.top/downloads/Soundance-1.8.zip) · [GitHub 备用下载](https://github.com/beige826/Soundance/releases/latest)
+[下载 DMG](https://soundance.top/downloads/Soundance-1.8.1.dmg) · [下载 ZIP](https://soundance.top/downloads/Soundance-1.8.1.zip) · [GitHub 备用下载](https://github.com/beige826/Soundance/releases/latest)
 
 ### 安装步骤
 
@@ -60,7 +62,7 @@ Soundance 是一款 Mac 菜单栏音频工具。调节每个 App 的音量、切
 2. 从「应用程序」打开 Soundance。启动后，点击菜单栏里的 Soundance 图标即可开始使用。
 3. 更新已有版本时，请先退出正在运行的 Soundance，再替换安装。
 
-从 GitHub 下载时，请选择 **Soundance-1.8.dmg** 或 **Soundance-1.8.zip**，不要选择自动生成的「Source code」附件。
+从 GitHub 下载时，请选择 **Soundance-1.8.1.dmg** 或 **Soundance-1.8.1.zip**，不要选择自动生成的「Source code」附件。
 
 官网版已通过 Apple 公证。请从官网或本仓库的 Releases 页面获取安装包。首次打开时，macOS 可能会要求确认。
 
